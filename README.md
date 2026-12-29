@@ -8,7 +8,7 @@ I have completed my Bachelor of Computer Applications (BCA) in 2026. Currently, 
 
 
 
-###🛠️ Tech Stack & Tools
+### 🛠️ Tech Stack & Tools
 
 - Languages: Python (Beginner), C (Basic).
 - Database: SQL (Learning).
@@ -17,7 +17,7 @@ I have completed my Bachelor of Computer Applications (BCA) in 2026. Currently, 
 
 
 
-###🔭 Current Learning & Practice
+### 🔭 Current Learning & Practice
 
 - Python Programming:
   - Learning Python fundamentals and programming concepts.
@@ -33,7 +33,7 @@ I have completed my Bachelor of Computer Applications (BCA) in 2026. Currently, 
 
 
 
-###🚀 Career Goals
+### 🚀 Career Goals
 
 - Become a skilled Data Engineer.
 - Develop real-world programming projects.
@@ -42,7 +42,7 @@ I have completed my Bachelor of Computer Applications (BCA) in 2026. Currently, 
 
 
 
-###📚 Education
+### 📚 Education
 
 - Bachelor of Computer Applications (BCA)
 - S.S. Jain Subodh PG Mahila Mahavidyalaya, Jaipur.
@@ -50,7 +50,7 @@ I have completed my Bachelor of Computer Applications (BCA) in 2026. Currently, 
 
 
 
-###📫 Connect With Me
+### 📫 Connect With Me
 
 - Location: Jaipur, Rajasthan, India.
 - GitHub: psharma30807-jpg
@@ -58,7 +58,7 @@ I have completed my Bachelor of Computer Applications (BCA) in 2026. Currently, 
 
 
 
-###💡 Personal Interests
+### 💡 Personal Interests
 
 - Learning new technologies.
 - Exploring programming.
