@@ -33,6 +33,15 @@ I have completed my Bachelor of Computer Applications (BCA) in 2026. Currently, 
 
 
 
+### 🚀 Projects
+
+#### 📊 [Sales CSV Data Cleaner](https://github.com)
+- Automated data-cleaning pipeline built using **Python**, **Pandas**, and **GitHub Actions**.
+- Removes duplicate rows and fills missing values (`0` for numbers, `"Unknown"` for text).
+- Runs automatically via a custom workflow (`run_cleaner.yml`) and saves `cleaned_sales_data.csv`.
+
+
+
 ### 🚀 Career Goals
 
 - Become a skilled Data Engineer.
