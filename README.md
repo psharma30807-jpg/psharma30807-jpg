@@ -35,8 +35,8 @@ I have completed my Bachelor of Computer Applications (BCA) in 2026. Currently, 
 
 ### 🚀 Projects
 
+### 📊 [Sales CSV Data Cleaner](https://github.com/psharma30807-jpg/CSV---data---cleaner-)
 
-### 📊 [Sales CSV Data Cleaner](https://github.comा-paharma30807-jpg/Cleaner-.py)
 
 
 
