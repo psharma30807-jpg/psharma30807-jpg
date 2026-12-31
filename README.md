@@ -35,7 +35,14 @@ I have completed my Bachelor of Computer Applications (BCA) in 2026. Currently, 
 
 ### 🚀 Projects
 
-### 📊 [Sales CSV Data Cleaner](https://github.com/psharma30807-jpg/CSV---data---cleaner-)
+### 📊 Sales CSV Data Cleaner
+
+A Python-based web application for cleaning and analyzing sales data.
+
+- 🚀 [Live Demo](https://priyanshi-sales-cleaner.streamlit.app)
+- 💻 [Source Code](https://github.com/psharma30807-jpg/CSV---data---cleaner-)
+
+**Technologies:** Python, Pandas, Streamlit, Plotly
 
 
 
